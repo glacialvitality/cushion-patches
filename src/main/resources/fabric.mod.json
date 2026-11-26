@@ -8,8 +8,8 @@
 		"GlacialVitality"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/glacialvitality/cushion-patches",
+		"issues": "https://github.com/glacialvitality/cushion-patches/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/cushion-patches/icon.png",
