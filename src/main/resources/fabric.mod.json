@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "cushion-patches",
+	"version": "${version}",
+	"name": "Cushion Patches",
+	"description": "Makes Cushions and Armor Stands not break by projectiles and lightning strikes.",
+	"authors": [
+		"GlacialVitality"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/cushion-patches/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "net.vitality.cpatches.CushionPatches",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"cushion-patches.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
